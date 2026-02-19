@@ -1,0 +1,4 @@
+com\example\producer\ProducerApplication.class
+com\example\producer\controller\KafkaController.class
+com\example\producer\entity\Employee.class
+com\example\producer\service\KafkaService.class
